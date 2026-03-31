@@ -1,8 +1,8 @@
-# Mihari
+# Mihari Logger
 
 Lightweight log collection and transport library for Python.
 
-Mihari collects structured log entries and ships them to an HTTP API with
+Mihari Logger collects structured log entries and ships them to an HTTP API with
 automatic batching, gzip compression, retry with exponential backoff, and
 graceful shutdown.  It works as a standalone client or as a drop-in
 `logging.Handler` for Python's standard library.
@@ -22,7 +22,7 @@ graceful shutdown.  It works as a standalone client or as a drop-in
 ## Installation
 
 ```bash
-pip install mihari
+pip install mihari-logger
 ```
 
 ## Quick Start
@@ -167,15 +167,15 @@ Each log entry is sent as JSON:
 
 ```bash
 # Clone and install in development mode
-git clone https://github.com/mihari/mihari-python.git
-cd mihari-python
+git clone https://github.com/mihari/mihari-logger-python.git
+cd mihari-logger-python
 pip install -e ".[dev]"
 
 # Run tests
 pytest
 
 # Run tests with coverage
-pytest --cov=mihari --cov-report=term-missing
+pytest --cov=mihari_logger --cov-report=term-missing
 
 # Lint
 ruff check src/ tests/

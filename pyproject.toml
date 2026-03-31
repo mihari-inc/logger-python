@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mihari"
+name = "mihari-logger"
 version = "0.1.0"
 description = "Lightweight log collection and transport library for Python"
 readme = "README.md"
@@ -39,9 +39,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mihari/mihari-python"
-Repository = "https://github.com/mihari/mihari-python"
-Issues = "https://github.com/mihari/mihari-python/issues"
+Homepage = "https://github.com/mihari/mihari-logger-python"
+Repository = "https://github.com/mihari/mihari-logger-python"
+Issues = "https://github.com/mihari/mihari-logger-python/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/mihari"]

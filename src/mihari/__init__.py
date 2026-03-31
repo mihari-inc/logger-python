@@ -1,4 +1,4 @@
-"""Mihari -- lightweight log collection and transport for Python."""
+"""Mihari Logger -- lightweight log collection and transport for Python."""
 
 from mihari.client import Mihari
 from mihari.handlers import MihariHandler
