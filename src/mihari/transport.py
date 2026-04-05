@@ -33,7 +33,7 @@ class Transport:
         endpoint: str,
         config: TransportConfig | None = None,
     ) -> None:
-        merged: TransportConfig = {**DEFAULT_TRANSPORT_CONFIG, **(config or {})}  # type: ignore[typeddict-item]
+        merged: TransportConfig = {**DEFAULT_TRANSPORT_CONFIG, **(config or {})}
 
         self._token = token
         self._endpoint = endpoint.rstrip("/")
